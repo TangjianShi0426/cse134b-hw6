@@ -16,9 +16,9 @@ The website supports responsive layouts, light and dark themes, saved user prefe
 ## Links
 
 - Repository: https://github.com/TangjianShi0426/cse134b-hw6
-- Deployed Website: DEPLOYED_URL
-- Collection Index: DEPLOYED_URL/projects.html
-- Web Component: DEPLOYED_URL/projects.html#github-widget
+- Deployed Website: https://fastidious-daifuku-62c566.netlify.app
+- Collection Index: https://fastidious-daifuku-62c566.netlify.app/projects.html
+- Web Component: https://fastidious-daifuku-62c566.netlify.app/projects.html#github-widget
 
 ## Build and Preview Instructions
 
@@ -216,3 +216,17 @@ I would also confirm that compact mode and theme switching continue to work.
 This assignment helped me understand how static site generation, structured content, and client-side JavaScript can work together.
 
 I learned how to organize a website using reusable templates, reduce duplicated code, handle API failures, and keep important content accessible even when JavaScript is unavailable.
+
+## Deployed Rebuild Check Links
+
+### Part 1 - Shared Layout
+
+- [Home](https://fastidious-daifuku-62c566.netlify.app/)
+- [About](https://fastidious-daifuku-62c566.netlify.app/about.html)
+- [Projects](https://fastidious-daifuku-62c566.netlify.app/projects.html)
+- [Contact](https://fastidious-daifuku-62c566.netlify.app/contact.html)
+
+### Part 2 - Generated Collection
+
+- [Collection Index](https://fastidious-daifuku-62c566.netlify.app/projects.html)
+- [New Project Detail](https://fastidious-daifuku-62c566.netlify.app/projects/cloth-simulation.html)

@@ -1,0 +1,43 @@
+
+[
+    {
+        "slug": "web-development",
+        "title": "Web Development Portfolio",
+        "summary": "A responsive personal portfolio built with modern web technologies.",
+        "technologies": [
+            "HTML5",
+            "CSS",
+            "JavaScript",
+            "Eleventy"
+        ],
+        "description": "This project is my personal portfolio developed throughout CSE 134B at UC San Diego. The website introduces my background, technical skills, and computer science projects.",
+        "implementation": "I used semantic HTML for page structure, CSS for responsive layouts, and JavaScript for interactive features. I also integrated Eleventy to generate pages using shared layouts and structured content.",
+        "learning": "This project helped me understand accessibility, responsive design, DOM manipulation, and static site generation."
+    },
+    {
+        "slug": "computer-graphics",
+        "title": "Computer Graphics Project",
+        "summary": "A graphics programming project exploring rendering, animation, and lighting.",
+        "technologies": [
+            "Python",
+            "Slang",
+            "Computer Graphics"
+        ],
+        "description": "This project explores computer graphics techniques through rendering and animation assignments in CSE 167 at UC San Diego.",
+        "implementation": "I worked with shaders, geometric shapes, lighting, and animation to generate visual results. The project involved implementing graphics algorithms and testing their output.",
+        "learning": "I gained experience with graphics programming, rendering pipelines, shader development, and debugging visual results."
+    },
+    {
+        "slug": "cloth-simulation",
+        "title": "Cloth and Rope Simulation",
+        "summary": "A physics-based animation project that simulates cloth, ropes, and collisions.",
+        "technologies": [
+            "Python",
+            "Slang",
+            "Position Based Dynamics"
+        ],
+        "description": "This project was developed for CSE 167 at UC San Diego. It focuses on simulating the movement of cloth and ropes under physical constraints and interactions with surrounding objects.",
+        "implementation": "I used Position Based Dynamics to predict particle positions, project constraints, and update velocities. I also worked on collision handling between simulated objects and surrounding geometry.",
+        "learning": "This project helped me understand physics-based animation, numerical simulation, collision detection, and constraint solving."
+    }
+]

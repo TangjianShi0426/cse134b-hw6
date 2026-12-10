@@ -1,0 +1,90 @@
+---
+layout: layout.njk
+title: Projects
+heading: My Projects
+permalink: projects.html
+---
+<section>
+    <h2>Featured Projects</h2>
+
+    <p>
+        Here are some projects I have worked on
+        during my Computer Science studies.
+        Select a project to learn more about its
+        implementation and technologies.
+    </p>
+
+    {% for project in projects %}
+    <article class="project-card">
+        <h3>
+            <a href="projects/{{ project.slug }}.html">
+                {{ project.title }}
+            </a>
+        </h3>
+
+        <p>{{ project.summary }}</p>
+
+        <p>
+            Technologies:
+            <strong>
+                {{ project.technologies | join(", ") }}
+            </strong>
+        </p>
+
+        <p>
+            <a href="projects/{{ project.slug }}.html">
+                View Project Details
+            </a>
+        </p>
+    </article>
+    {% endfor %}
+</section>
+
+<section class="github-section">
+    <h2>Live GitHub Projects</h2>
+
+    <p>
+        Explore my recently updated public repositories
+        directly from GitHub. You can view the source code,
+        programming languages, and repository activity.
+    </p>
+
+    <button type="button"
+            id="github-compact"
+            aria-pressed="false"
+            hidden>
+        Enable Compact Mode
+    </button>
+
+    <github-projects id="github-widget">
+    </github-projects>
+
+    <noscript>
+        <p>
+            JavaScript is disabled. Live repository
+            information is unavailable.
+            You can still browse my featured projects
+            or visit my GitHub profile below.
+        </p>
+    </noscript>
+
+    <p>
+        <a href="https://github.com/TangjianShi0426?tab=repositories">
+            View All Repositories on GitHub
+        </a>
+    </p>
+</section>
+
+<section>
+    <h2>Project Development Process</h2>
+
+    <ol>
+        <li>Understand the problem.</li>
+        <li>Plan the solution.</li>
+        <li>Implement the project.</li>
+        <li>Test and debug.</li>
+        <li>Review the results.</li>
+    </ol>
+</section>
+
+<script src="github-projects.js" defer></script>

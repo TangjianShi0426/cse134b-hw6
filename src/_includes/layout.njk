@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Computer Science student portfolio at UC San Diego">
+
+    <title>{{ title }} | Computer Science Portfolio</title>
+
+    
+<script>
+    try {
+        const savedTheme = localStorage.getItem("theme");
+        document.documentElement.dataset.theme =
+            savedTheme === "dark" ? "dark" : "light";
+    } catch (error) {
+        document.documentElement.dataset.theme = "light";
+    }
+</script>
+
+<link rel="stylesheet" href="{{ rootPath | default('./') }}style.css">
+<script src="{{ rootPath | default('./') }}theme.js" defer></script>
+
+</head>
+
+<body>
+    <header>
+        <h1>{{ heading | default(title) }}</h1>
+
+        {% if welcome %}
+        <p>Welcome to my personal website!</p>
+        {% endif %}
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="{{ rootPath | default('./') }}index.html">Home</a></li>
+                <li><a href="{{ rootPath | default('./') }}about.html">About</a></li>
+                <li><a href="{{ rootPath | default('./') }}projects.html">Projects</a></li>
+                <li><a href="{{ rootPath | default('./') }}contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <button type="button" id="theme-toggle">
+            Switch to Dark Mode
+        </button>
+
+        <noscript>
+            <style>
+                #theme-toggle {
+                    display: none;
+                }
+            </style>
+        </noscript>
+    </header>
+
+    <main>
+        {{ content | safe }}
+    </main>
+
+    {% include "footer.njk" %}
+</body>
+</html>

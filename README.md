@@ -22,7 +22,8 @@ The website supports responsive layouts, light and dark themes, saved user prefe
 
 ## Build and Preview Instructions
 
-Node.js version tested: v26.13.1
+- Node.js: v26.13.1
+- Eleventy: v3.1.8
 
 Install dependencies:
 
